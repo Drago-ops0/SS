@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Cartivo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css"><link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body data-page="contact" data-base="../">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div id="site-header"></div>
+  <main id="contenu">
+    <section class="phead"><div class="wrap">
+      <ol class="crumbs"><li><a href="../index.html">Accueil</a></li><li>Contact</li></ol>
+      <h1>Contactez-nous</h1>
+      <p class="lead">Une question, un souci avec une commande ? Notre équipe vous répond.</p>
+    </div></section>
+
+    <section class="pbody"><div class="wrap">
+      <div class="cards3">
+        <div class="info"><svg class="ic"><use href="#i-mail"/></svg><div><h3>E-mail</h3><p>contact@cartivo.fr</p></div></div>
+        <div class="info"><svg class="ic"><use href="#i-clock"/></svg><div><h3>Horaires</h3><p>Du lundi au vendredi<br>9h – 18h</p></div></div>
+        <div class="info"><svg class="ic"><use href="#i-headset"/></svg><div><h3>Support</h3><p>Réponse sous 24 h ouvrées</p></div></div>
+      </div>
+
+      <form class="panel" data-demo="#c-ok" style="max-width:760px;margin-inline:auto">
+        <h2 class="panel__title">Envoyer un message</h2>
+        <div class="row row--2">
+          <div class="field"><label for="c-n">Nom</label><input id="c-n" autocomplete="name" required></div>
+          <div class="field"><label for="c-m">E-mail</label><input id="c-m" type="email" autocomplete="email" required></div>
+        </div>
+        <div class="field"><label for="c-s">Sujet</label>
+          <select id="c-s"><option>Question sur une commande</option><option>Vérification de solde</option><option>Revente / rachat</option><option>Autre demande</option></select></div>
+        <div class="field"><label for="c-t">Message</label><textarea id="c-t" required></textarea></div>
+        <button class="btn btn--primary" type="submit">Envoyer</button>
+        <div class="result" id="c-ok" style="margin-top:1.2rem"><div class="note note--ok"><svg class="ic"><use href="#i-check"/></svg><span>Votre message a bien été envoyé. Nous vous répondrons sous 24 h ouvrées.</span></div></div>
+      </form>
+    </div></section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/brands.js"></script><script src="../assets/js/site.js"></script><script src="../assets/js/pages.js"></script>
+</body>
+</html>

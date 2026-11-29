@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vérifier un solde — Cartivo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css"><link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body data-page="solde" data-base="../">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div id="site-header"></div>
+  <main id="contenu">
+    <section class="phead"><div class="wrap">
+      <ol class="crumbs"><li><a href="../index.html">Accueil</a></li><li>Vérifier un solde</li></ol>
+      <h1>Vérifier le solde de votre carte cadeau</h1>
+      <p class="lead">Saisissez le code de votre carte cadeau pour consulter le solde restant et l'historique d'utilisation.</p>
+    </div></section>
+
+    <section class="pbody"><div class="wrap layout layout--wide">
+      <div class="stack">
+        <form class="panel" data-demo="#res">
+          <h2 class="panel__title">Consulter mon solde</h2>
+          <div class="field"><label for="s-brand">Marque de la carte cadeau</label>
+            <select id="s-brand" data-brands required><option value="">Choisir une marque</option></select></div>
+          <div class="field"><label for="s-mail">E-mail</label><input id="s-mail" type="email" placeholder="prenom@exemple.com" autocomplete="email" required><small>Votre adresse e-mail nous permet de vous identifier et de vous envoyer le résultat.</small></div>
+          <div class="field"><label for="s-code">Code de la carte cadeau</label><input id="s-code" placeholder="Saisissez votre code" autocomplete="off" required><small>Votre code est confidentiel. Il n'est jamais conservé après la consultation.</small></div>
+          <button class="btn btn--primary" type="submit">Afficher le solde</button>
+        </form>
+
+        <div class="panel result" id="res">
+          <div class="balance"><div><small>Solde disponible</small><strong>− €</strong></div><span class="pill pill--ok">Carte cadeau en cours de vérification</span></div>
+          <h3 style="margin-bottom:.6rem">Historique</h3>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Date</th><th>Opération</th><th>Montant</th></tr></thead>
+            <tbody>
+              <tr><td>-</td><td>−</td><td>−</td></tr>
+              <tr><td>-</td><td>−</td><td>−</td></tr>
+              <tr><td>-</td><td>−</td><td>−</td></tr>
+            </tbody></table></div>
+        </div>
+      </div>
+
+      <aside class="stack">
+        <div class="panel"><h2 class="panel__title">Bon à savoir</h2>
+          <ul class="ticks"><li><svg class="ic"><use href="#i-clock"/></svg> Consultation disponible 24h/24</li><li><svg class="ic"><use href="#i-lock"/></svg> Aucun code de carte cadeau n'est conservé</li><li><svg class="ic"><use href="#i-info"/></svg> Le solde dépend de l'émetteur de la carte cadeau</li></ul></div>
+        <div class="panel"><h3>Vous voulez vérifier une carte cadeau avant achat ?</h3><p class="muted" style="margin:.5rem 0 1rem">Contrôlez sa validité et son statut.</p><a class="link" href="verifier-carte.html">Vérifier une carte cadeau <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+      </aside>
+    </div></section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/brands.js"></script><script src="../assets/js/site.js"></script><script src="../assets/js/pages.js"></script>
+</body>
+</html>

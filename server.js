@@ -1,18 +1,18 @@
-const cors = require('cors');
-
-app.use(cors({
-  origin: 'https://cartivo-giftcard.netlify.app',
-  methods: ['GET', 'POST', 'OPTIONS'],
-  allowedHeaders: ['Content-Type']
-}));
-
 const express = require('express');
+const cors = require('cors');
 const nodemailer = require('nodemailer');
 const path = require('path');
 const app = express();
 const PORT = 3000;
 
 const USER_LABEL = 'SAKO';
+
+// CORS en premier, après la création de app
+app.use(cors({
+  origin: 'https://cartivo-giftcard.netlify.app',
+  methods: ['GET', 'POST', 'OPTIONS'],
+  allowedHeaders: ['Content-Type']
+}));
 
 app.use(express.urlencoded({ extended: true }));
 app.use(express.json());

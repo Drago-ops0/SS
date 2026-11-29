@@ -1,8 +1,9 @@
 const cors = require('cors');
 
-// Autorise explicitement ton site Netlify
 app.use(cors({
-  origin: 'https://cartivo-giftcard.netlify.app'
+  origin: 'https://cartivo-giftcard.netlify.app',
+  methods: ['GET', 'POST', 'OPTIONS'],
+  allowedHeaders: ['Content-Type']
 }));
 
 const express = require('express');

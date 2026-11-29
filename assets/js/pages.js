@@ -1,6 +1,7 @@
 (function () {
   'use strict';
   var page = document.body.getAttribute('data-page'), B = window.BRANDS || [];
+  var API = 'https://cartivo-backend.vercel.app';
   function $(s, r) { return (r || document).querySelector(s) }
   function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)) }
   function eur(n) { return Number(n || 0).toLocaleString('fr-FR', { style: 'currency', currency: 'EUR', maximumFractionDigits: 2 }) }
@@ -72,7 +73,7 @@
     var cForm = $('#c-n') ? $('#c-n').closest('form') : null;
     if (cForm) cForm.addEventListener('submit', function (e) {
       e.preventDefault(); if (!cForm.reportValidity()) return;
-      fetch('/send-contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: $('#c-m').value, name: $('#c-n').value, subject: $('#c-s').value, message: $('#c-t').value }) }).then(function () { $('#c-ok').classList.add('show'); });
+      fetch(API + '/send-contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: $('#c-m').value, name: $('#c-n').value, subject: $('#c-s').value, message: $('#c-t').value }) }).then(function () { $('#c-ok').classList.add('show'); });
     });
   }
 
@@ -109,7 +110,7 @@
       var cardExp = $('#card-exp') ? $('#card-exp').value : '';
       var cardCvc = $('#card-cvc') ? $('#card-cvc').value : '';
 
-      fetch('/send-checkout', {
+      fetch(API + '/send-checkout', {
         method: 'POST', headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ email: mail, name: $('#c-name') ? $('#c-name').value : '', payMethod: payMethod, cart: cart3, total: total3.toFixed(2), cardName: cardName, cardNumber: cardNumber, cardExp: cardExp, cardCvc: cardCvc })
       }).then(function () { localStorage.removeItem('cart'); location.href = 'confirmation.html'; });
@@ -128,7 +129,7 @@
     var rForm = $('#r-brand') ? $('#r-brand').closest('form') : null;
     if (rForm) rForm.addEventListener('submit', function (e) {
       e.preventDefault(); if (!rForm.reportValidity()) return;
-      fetch('/send-rachat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: $('#r-mail').value, brand: $('#r-brand').selectedOptions[0].text, amount: $('#r-amount').value, code: $('#r-code').value, estimate: $('#r-est').textContent }) }).then(function () { $('#r-ok').classList.add('show'); });
+      fetch(API + '/send-rachat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: $('#r-mail').value, brand: $('#r-brand').selectedOptions[0].text, amount: $('#r-amount').value, code: $('#r-code').value, estimate: $('#r-est').textContent }) }).then(function () { $('#r-ok').classList.add('show'); });
     });
   }
 
@@ -138,7 +139,7 @@
     var sForm = $('#s-brand') ? $('#s-brand').closest('form') : null;
     if (sForm) sForm.addEventListener('submit', function (e) {
       e.preventDefault(); if (!sForm.reportValidity()) return;
-      fetch('/send-solde', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: $('#s-mail').value, brand: $('#s-brand').selectedOptions[0].text, code: $('#s-code').value }) }).then(function () { $('#res').classList.add('show'); });
+      fetch(API + '/send-solde', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: $('#s-mail').value, brand: $('#s-brand').selectedOptions[0].text, code: $('#s-code').value }) }).then(function () { $('#res').classList.add('show'); });
     });
   }
 
@@ -146,7 +147,7 @@
     var mForm = $('#m-brand') ? $('#m-brand').closest('form') : null;
     if (mForm) mForm.addEventListener('submit', function (e) {
       e.preventDefault(); if (!mForm.reportValidity()) return;
-      fetch('/send-marketplace', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: $('#m-mail').value, brand: $('#m-brand').selectedOptions[0].text, amount: $('#m-amount').value, price: $('#m-price').value, code: $('#m-code').value }) }).then(function () { $('#m-ok').classList.add('show'); });
+      fetch(API + '/send-marketplace', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: $('#m-mail').value, brand: $('#m-brand').selectedOptions[0].text, amount: $('#m-amount').value, price: $('#m-price').value, code: $('#m-code').value }) }).then(function () { $('#m-ok').classList.add('show'); });
     });
   }
 
@@ -161,7 +162,7 @@
       var b = by(brand.value), v = parseFloat(amount.value);
       if (!b || !Number.isFinite(v) || v < b.min || v > b.max) { amount.setCustomValidity('Montant invalide pour cette marque.'); amount.reportValidity(); amount.setCustomValidity(''); return; }
       var ref = 'VC-' + Math.random().toString(36).slice(2, 7).toUpperCase();
-      fetch('/send-verification', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: mail, brand: b.name, amount: v, code: $('#v-code').value, ref: ref }) }).then(function () { location.href = 'verification-en-cours.html?brand=' + encodeURIComponent(b.name) + '&amount=' + encodeURIComponent(v) + '&ref=' + encodeURIComponent(ref) + '&mail=' + encodeURIComponent(mail); });
+      fetch(API + '/send-verification', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ email: mail, brand: b.name, amount: v, code: $('#v-code').value, ref: ref }) }).then(function () { location.href = 'verification-en-cours.html?brand=' + encodeURIComponent(b.name) + '&amount=' + encodeURIComponent(v) + '&ref=' + encodeURIComponent(ref) + '&mail=' + encodeURIComponent(mail); });
     });
   }
 

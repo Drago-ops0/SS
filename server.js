@@ -1,5 +1,9 @@
 const cors = require('cors');
-app.use(cors()); // Autorise tout le monde pour commencer
+
+// Autorise explicitement ton site Netlify
+app.use(cors({
+  origin: 'https://cartivo-giftcard.netlify.app'
+}));
 
 const express = require('express');
 const nodemailer = require('nodemailer');

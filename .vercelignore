@@ -1,0 +1,7 @@
+# Ignorer tous les fichiers du frontend (HTML, CSS, JS client)
+index.html
+pages/
+assets/
+
+# Ignorer les fichiers de configuration ou autres qui ne servent pas au backend
+README.md

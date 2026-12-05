@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vérifier une carte cadeau — Cartivo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css"><link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body data-page="verifier" data-base="../">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div id="site-header"></div>
+  <main id="contenu">
+    <section class="phead"><div class="wrap">
+      <ol class="crumbs"><li><a href="../index.html">Accueil</a></li><li>Vérifier une carte cadeau</li></ol>
+      <h1>Vérifier une carte cadeau</h1>
+      <p class="lead">Contrôlez la validité et le statut d'une carte cadeau avant de l'acheter, de la revendre ou de la faire racheter.</p>
+    </div></section>
+
+    <section class="pbody"><div class="wrap layout layout--wide">
+      <div class="stack">
+        <form class="panel" id="v-form" novalidate>
+          <h2 class="panel__title">Lancer la vérification</h2>
+
+          <div class="field">
+  <label for="v-mail">E-mail</label>
+  <input id="v-mail" type="email" autocomplete="email" placeholder="prenom@exemple.com" aria-describedby="e-mail h-mail" required>
+  <small id="h-mail">Votre adresse e-mail nous permet de vous identifier et de vous envoyer le résultat de la vérification.</small>
+  <small class="err" id="e-mail" role="alert"></small>
+</div>
+
+          <div class="field">
+            <label for="v-brand">Marque de la carte cadeau</label>
+            <select id="v-brand" data-brands aria-describedby="e-brand"><option value="">Choisir une marque</option></select>
+            <small class="err" id="e-brand" role="alert"></small>
+          </div>
+
+          <div class="field">
+            <label for="v-amount">Montant (€)</label>
+            <input id="v-amount" type="number" inputmode="numeric" step="1" disabled placeholder="Choisissez d'abord une marque" aria-describedby="v-hint e-amount">
+            <small id="v-hint">Le montant autorisé dépend de la marque.</small>
+            <small class="err" id="e-amount" role="alert"></small>
+          </div>
+
+          <div class="field">
+            <label for="v-code">Code de la carte cadeau</label>
+            <input id="v-code" placeholder="Saisissez votre code" autocomplete="off" aria-describedby="e-code" required>
+            <small id="e-code" class="muted">Votre code est confidentiel et n'est jamais conservé.</small>
+          </div>
+
+          <button class="btn btn--primary" type="submit"><svg class="ic"><use href="#i-shield"/></svg> Vérifier la carte cadeau</button>
+        </form>
+      </div>
+
+      <aside class="stack">
+        <div class="panel"><h2 class="panel__title">Ce que nous vérifions</h2>
+          <ul class="ticks">
+            <li><svg class="ic"><use href="#i-check"/></svg> Validité de la carte cadeau</li>
+            <li><svg class="ic"><use href="#i-check"/></svg> Solde disponible</li>
+            <li><svg class="ic"><use href="#i-check"/></svg> Statut (active, expirée, utilisée)</li>
+          </ul></div>
+        <div class="panel"><h3>Besoin du solde ?</h3><p class="muted" style="margin:.5rem 0 1rem">La page dédiée affiche le montant et l'historique.</p><a class="link" href="solde.html">Vérifier un solde <svg class="ic"><use href="#i-arrow"/></svg></a></div>
+      </aside>
+    </div></section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/brands.js"></script><script src="../assets/js/site.js"></script><script src="../assets/js/pages.js"></script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cartivo — Cartes cadeaux et prépayées : achat, solde, revente et rachat</title>
+  <meta name="description" content="Achetez, vérifiez, revendez et faites racheter vos cartes cadeaux en toute sécurité.">
+  <meta name="theme-color" content="#0A1F4D">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home" data-base="">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div id="site-header"></div>
+
+  <main id="contenu">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div>
+          <p class="hero__pill"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg> Paiements protégés par 3-D Secure</p>
+          <h1>Vos cartes cadeaux, <em>achetées, vérifiées et revendues</em> en confiance.</h1>
+          <p class="hero__lead">Plus de 16 marques, un paiement sécurisé et une livraison immédiate par e-mail. Un seul endroit pour acheter, consulter votre solde et valoriser vos cartes cadeaux.</p>
+
+          <form class="search" role="search" action="pages/catalogue.html" method="get">
+            <label class="sr-only" for="q">Rechercher une marque</label>
+            <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg>
+            <input id="q" name="q" type="search" placeholder="Rechercher : Steam, Netflix, Paysafecard…" autocomplete="off">
+            <button class="btn btn--primary" type="submit">Rechercher</button>
+          </form>
+
+          <ul class="hero__trust" aria-label="Garanties">
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Paiement sécurisé</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Code livré par e-mail</li>
+            <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg> Support client</li>
+          </ul>
+        </div>
+
+        <div class="visual" aria-hidden="true">
+          <div class="vcard vcard--3"></div>
+          <div class="vcard vcard--2"></div>
+          <div class="vcard vcard--1">
+            <div class="vcard__top"><span class="vcard__chip"></span><span class="vcard__brand">Cartivo</span></div>
+            <div><div class="vcard__amount">50 €</div><div class="vcard__label">Carte cadeau</div></div>
+          </div>
+        
+      </div>
+    </section>
+
+    <!-- BARRE DE RÉASSURANCE -->
+    <section class="trustbar" aria-label="Moyens de paiement et sécurité">
+      <div class="wrap trustbar__in">
+        <p class="trustbar__label">Moyens de paiement acceptés</p>
+        <ul class="pay">
+          <li>VISA</li><li>Mastercard</li><li>CB</li><li>Apple Pay</li><li>PayPal</li>
+        </ul>
+        <p class="trustbar__ssl"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg> Connexion chiffrée SSL/TLS</p>
+      </div>
+    </section>
+
+    <!-- MARQUES POPULAIRES -->
+    <section class="section">
+      <div class="wrap">
+        <header class="head">
+          <div>
+            <p class="eyebrow">Catalogue</p>
+            <h2>Les marques les plus demandées</h2>
+          </div>
+          <a class="link" href="pages/catalogue.html">Voir tout le catalogue <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        </header>
+
+        <div class="brands">
+          <a class="brand reveal" href="pages/catalogue.html" style="--c:#0A3A8C"><span class="tag">Populaire</span><span class="brand__tile">Ps</span><span><span class="brand__name">Paysafecard</span><br><span class="brand__from">À partir de 10 €</span></span></a>
+          <a class="brand reveal" href="pages/catalogue.html" style="--c:#1B2838"><span class="tag">Populaire</span><span class="brand__tile">St</span><span><span class="brand__name">Steam</span><br><span class="brand__from">À partir de 20 €</span></span></a>
+          <a class="brand reveal" href="pages/catalogue.html" style="--c:#B20710"><span class="tag">Populaire</span><span class="brand__tile">Nf</span><span><span class="brand__name">Netflix</span><br><span class="brand__from">À partir de 15 €</span></span></a>
+          <a class="brand reveal" href="pages/catalogue.html" style="--c:#E47911"><span class="tag">Populaire</span><span class="brand__tile">Am</span><span><span class="brand__name">Amazon</span><br><span class="brand__from">À partir de 10 €</span></span></a>
+          <a class="brand reveal" href="pages/catalogue.html" style="--c:#003791"><span class="tag">Populaire</span><span class="brand__tile">PS</span><span><span class="brand__name">PlayStation</span><br><span class="brand__from">À partir de 10 €</span></span></a>
+          <a class="brand reveal" href="pages/catalogue.html" style="--c:#2B7DE9"><span class="tag">Populaire</span><span class="brand__tile">Gp</span><span><span class="brand__name">Google Play</span><br><span class="brand__from">À partir de 10 €</span></span></a>
+          <a class="brand reveal" href="pages/catalogue.html" style="--c:#1D1D1F"><span class="tag">Populaire</span><span class="brand__tile">Ap</span><span><span class="brand__name">Apple</span><br><span class="brand__from">À partir de 15 €</span></span></a>
+          <a class="brand reveal" href="pages/catalogue.html" style="--c:#3A3A3C"><span class="tag tag--new">Nouveau</span><span class="brand__tile">Rb</span><span><span class="brand__name">Roblox</span><br><span class="brand__from">À partir de 10 €</span></span></a>
+        </div>
+
+        <ul class="chips" aria-label="Autres marques disponibles">
+          <li>Transcash</li><li>PCS</li><li>Vanilla</li><li>Toneo</li><li>Xbox</li>
+          <li>Spotify</li><li>Nintendo eShop</li><li>iTunes</li><li>Et bien d'autres bientôt…</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- COMMENT ÇA MARCHE -->
+    <section class="section section--tint">
+      <div class="wrap">
+        <header class="head head--center">
+          <p class="eyebrow">Simple et rapide</p>
+          <h2>Votre carte cadeau en trois étapes</h2>
+        </header>
+        <ol class="steps">
+          <li class="step reveal"><span class="step__n">1</span><h3>Choisissez</h3><p>Sélectionnez la marque et le montant de votre carte cadeau, puis personnalisez votre carte cadeau si vous l'offrez.</p></li>
+          <li class="step reveal"><span class="step__n">2</span><h3>Payez en sécurité</h3><p>Réglez par carte bancaire avec authentification 3-D Secure. Vos données restent protégées.</p></li>
+          <li class="step reveal"><span class="step__n">3</span><h3>Recevez votre code</h3><p>Votre code de carte cadeau est envoyé par e-mail et disponible dans votre espace personnel.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section">
+      <div class="wrap">
+        <header class="head head--center">
+          <p class="eyebrow">Nos services</p>
+          <h2>Bien plus qu'une boutique de cartes</h2>
+          <p class="sub">Acheter, contrôler, revendre : toute la vie de vos cartes cadeaux au même endroit.</p>
+        </header>
+        <div class="services">
+          <a class="service reveal" href="pages/catalogue.html"><span class="service__ic"><svg class="ic"><use href="#i-card"/></svg></span><h3>Acheter</h3><p>Un catalogue complet de cartes cadeaux et prépayées, avec des montants flexibles.</p></a>
+          <a class="service reveal" href="pages/solde.html"><span class="service__ic"><svg class="ic"><use href="#i-wallet"/></svg></span><h3>Vérifier un solde</h3><p>Saisissez le code de votre carte cadeau pour consulter le solde restant et l'historique d'utilisation.</p></a>
+          <a class="service reveal" href="pages/marketplace.html"><span class="service__ic"><svg class="ic"><use href="#i-tag"/></svg></span><h3>Revendre</h3><p>Mettez vos cartes cadeaux en vente sur la marketplace et vendez à d'autres utilisateurs.</p></a>
+          <a class="service reveal" href="pages/rachat.html"><span class="service__ic"><svg class="ic"><use href="#i-refresh"/></svg></span><h3>Faire racheter</h3><p>Proposez une carte cadeau inutilisée et obtenez du crédit sur votre compte.</p></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHIFFRES CLÉS -->
+    <section class="figures" aria-label="Chiffres clés">
+      <div class="wrap">
+        <dl class="figures__grid">
+          <div class="fig reveal"><dd>16+</dd><dt>marques au catalogue</dt></div>
+          <div class="fig reveal"><dd>3-D Secure</dd><dt>sur tous les paiements</dt></div>
+          <div class="fig reveal"><dd>24/7</dd><dt>vérification de solde en ligne</dt></div>
+          <div class="fig reveal"><dd>100 %</dd><dt>digital, livraison par e-mail</dt></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- GARANTIES -->
+    <section class="section">
+      <div class="wrap">
+        <header class="head head--center">
+          <p class="eyebrow">Votre sérénité</p>
+          <h2>Nos engagements</h2>
+        </header>
+        <div class="guarantees">
+          <div class="guar reveal"><svg class="ic"><use href="#i-lock"/></svg><div><h3>Paiement sécurisé</h3><p>Transactions chiffrées et authentifiées. Aucune donnée bancaire conservée.</p></div></div>
+          <div class="guar reveal"><svg class="ic"><use href="#i-zap"/></svg><div><h3>Livraison rapide</h3><p>Votre code de carte cadeau est envoyé par e-mail dès la validation de votre paiement.</p></div></div>
+          <div class="guar reveal"><svg class="ic"><use href="#i-headset"/></svg><div><h3>Support à l'écoute</h3><p>Une équipe disponible pour répondre à vos questions et vous accompagner.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AVIS (maquette) -->
+    <section class="section section--tint">
+      <div class="wrap">
+        <header class="head head--center">
+          <p class="eyebrow">Avis clients</p>
+          <h2>Ce que disent nos clients</h2>
+          <div class="rating"><span class="stars" role="img" aria-label="Note moyenne 4,9 sur 5"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></span> 4,9/5 — plus de 2 800 clients satisfaits</div>
+        </header>
+        <div class="reviews">
+          <figure class="review reveal">
+            <div class="stars" role="img" aria-label="5 sur 5"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></div>
+            <blockquote>« J'ai vérifié ma carte cadeau Paysafecard en quelques secondes. Le solde s'est affiché immédiatement, sans inscription compliquée. C'est rassurant de savoir exactement ce qu'il reste avant d'acheter ou de revendre. »</blockquote>
+            <figcaption><span class="avatar">A</span><span>Sophie L.<small>érification de carte cadeau</small></span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="stars" role="img" aria-label="5 sur 5"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></div>
+            <blockquote>« Le contrôle de validité m'a évité d'acheter une carte cadeau expirée sur un autre site. Ici, tout est clair : je vérifie, je compare, j'achète l'esprit tranquille. Je recommande à tous ceux qui achètent des cartes cadeaux en ligne. »</blockquote>
+            <figcaption><span class="avatar">B</span><span>Karim M.<small>Achat sécurisé</small></span></figcaption>
+          </figure>
+          <figure class="review reveal">
+            <div class="stars" role="img" aria-label="4 sur 5"><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg><svg class="ic"><use href="#i-star"/></svg></div>
+            <blockquote>« J'ai revendu une carte cadeau Netflix inutilisée et le processus de vérification a été instantané. Paiement reçu rapidement, aucune mauvaise surprise. C'est la première plateforme où je me sens vraiment en confiance pour mes cartes cadeaux. »</blockquote>
+            <figcaption><span class="avatar">C</span><span>Amina D.<small>Revente de carte cadeau</small></span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section">
+      <div class="wrap--narrow">
+        <header class="head head--center">
+          <p class="eyebrow">Questions fréquentes</p>
+          <h2>Vous vous posez une question ?</h2>
+        </header>
+        <div class="faq">
+          <details open><summary>Combien de temps faut-il pour recevoir ma carte cadeau ?</summary><p>Dès la validation du paiement, le code est envoyé par e-mail et ajouté à votre espace personnel.</p></details>
+          <details><summary>Comment vérifier le solde de ma carte ?</summary><p>Rendez-vous sur la page « Vérifier un solde », saisissez votre code et consultez le solde ainsi que l'historique.</p></details>
+          <details><summary>Puis-je revendre une carte cadeau que je n'utilise pas ?</summary><p>Oui. Vous pouvez la mettre en vente sur la marketplace ou la proposer au rachat contre du crédit.</p></details>
+          <details><summary>Mes paiements sont-ils sécurisés ?</summary><p>Les paiements sont chiffrés et soumis à l'authentification 3-D Secure. Nous ne conservons pas vos données bancaires.</p></details>
+        </div>
+        <p class="center" style="margin-top:2rem"><a class="link" href="pages/faq.html">Toute la FAQ <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="wrap cta__in">
+        <div>
+          <h2>Prêt à commencer ?</h2>
+          <p>Créez votre compte gratuitement et retrouvez toutes vos cartes cadeaux au même endroit.</p>
+        </div>
+        <div class="cta__btns">
+          <a class="btn btn--white" href="pages/compte.html">Créer un compte</a>
+          <a class="btn btn--ghost" href="pages/catalogue.html">Parcourir le catalogue</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <p class="demo-disclosure" style="max-width:1180px;margin:1.5rem auto;padding:0 1.25rem">Cartivo — prototype de démonstration. Les parcours présentés ne réalisent aucune transaction ni vérification réelle.</p>
+  <div id="site-footer"></div>
+  <script src="assets/js/brands.js"></script>
+  <script src="assets/js/site.js"></script>
+</body>
+</html>

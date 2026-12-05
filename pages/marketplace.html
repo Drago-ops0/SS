@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marketplace — Cartivo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="../assets/css/style.css"><link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body data-page="revente" data-base="../">
+  <a class="skip" href="#contenu">Aller au contenu</a>
+  <div id="site-header"></div>
+  <main id="contenu">
+    <section class="phead"><div class="wrap">
+      <ol class="crumbs"><li><a href="../index.html">Accueil</a></li><li>Marketplace</li></ol>
+      <h1>Marketplace entre utilisateurs</h1>
+      <p class="lead">Achetez des cartes cadeaux à prix réduit ou mettez les vôtres en vente.</p>
+      <div class="btns" style="margin-top:1.6rem"><a class="btn btn--white" href="#vendre">Mettre une carte cadeau en vente</a></div>
+    </div></section>
+
+    <section class="pbody"><div class="wrap">
+      <div class="toolbar">
+        <div class="field"><label for="m-q">Recherche</label><input id="m-q" type="search" placeholder="Rechercher une annonce"></div>
+        <div class="field"><label for="m-b">Marque</label><select id="m-b" data-brands><option value="">Toutes</option></select></div>
+        <div class="field"><label for="m-s">Trier par</label><select id="m-s"><option>Plus récentes</option><option>Prix croissant</option><option>Meilleure remise</option></select></div>
+      </div>
+
+      <div class="listings">
+        <article class="listing">
+          <div class="listing__top"><span class="brand__tile" data-slug="steam" style="width:100%;aspect-ratio:16/10;font-size:1.5rem">St</span><span class="pill pill--ok">Vérifiée</span></div>
+          <div><h3>Carte cadeau Steam 50 €</h3><p class="muted" style="font-size:.85rem">Code jamais utilisé</p></div>
+          <div class="price"><strong>45 €</strong><s>50 €</s></div>
+          <div class="seller"><span class="avatar">ML</span><span>Marie L.<br><small>Vendeur vérifié</small></span></div>
+          <a class="btn btn--primary btn--block" href="produit.html?brand=steam">Voir l'annonce</a>
+        </article>
+
+        <article class="listing">
+          <div class="listing__top"><span class="brand__tile" data-slug="netflix" style="width:100%;aspect-ratio:16/10;font-size:1.5rem">Nf</span><span class="pill pill--ok">Vérifiée</span></div>
+          <div><h3>Carte cadeau Netflix 25 €</h3><p class="muted" style="font-size:.85rem">Sous blister</p></div>
+          <div class="price"><strong>22 €</strong><s>25 €</s></div>
+          <div class="seller"><span class="avatar">JD</span><span>Jean D.<br><small>Vendeur vérifié</small></span></div>
+          <a class="btn btn--primary btn--block" href="produit.html?brand=netflix">Voir l'annonce</a>
+        </article>
+
+        <article class="listing">
+          <div class="listing__top"><span class="brand__tile" data-slug="amazon" style="width:100%;aspect-ratio:16/10;font-size:1.5rem">Am</span><span class="pill pill--ok">Vérifiée</span></div>
+          <div><h3>Carte cadeau Amazon 100 €</h3><p class="muted" style="font-size:.85rem">Jamais grattée</p></div>
+          <div class="price"><strong>92 €</strong><s>100 €</s></div>
+          <div class="seller"><span class="avatar">SB</span><span>Sarah B.<br><small>Vendeur vérifié</small></span></div>
+          <a class="btn btn--primary btn--block" href="produit.html?brand=amazon">Voir l'annonce</a>
+        </article>
+
+        <article class="listing">
+          <div class="listing__top"><span class="brand__tile" data-slug="playstation" style="width:100%;aspect-ratio:16/10;font-size:1.5rem">PS</span><span class="pill pill--ok">Vérifiée</span></div>
+          <div><h3>Carte cadeau PlayStation 75 €</h3><p class="muted" style="font-size:.85rem">Code valide</p></div>
+          <div class="price"><strong>68 €</strong><s>75 €</s></div>
+          <div class="seller"><span class="avatar">TR</span><span>Thomas R.<br><small>Vendeur vérifié</small></span></div>
+          <a class="btn btn--primary btn--block" href="produit.html?brand=playstation">Voir l'annonce</a>
+        </article>
+      </div>
+
+      <div class="protect">
+        <div class="info"><svg class="ic"><use href="#i-shield"/></svg><div><h3>Cartes cadeaux vérifiées</h3><p>Chaque carte cadeau est contrôlée avant sa mise en vente.</p></div></div>
+        <div class="info"><svg class="ic"><use href="#i-lock"/></svg><div><h3>Paiement sécurisé</h3><p>Transactions protégées par 3-D Secure.</p></div></div>
+        <div class="info"><svg class="ic"><use href="#i-headset"/></svg><div><h3>Support dédié</h3><p>Une équipe disponible pour vous accompagner.</p></div></div>
+      </div>
+
+      <div class="panel" id="vendre" style="margin-top:3rem;max-width:760px;margin-inline:auto">
+        <h2 class="panel__title">Mettre une carte cadeau en vente</h2>
+        <form data-demo="#m-ok">
+          <div class="row row--2">
+            <div class="field"><label for="m-brand">Marque</label><select id="m-brand" data-brands required><option value="">Choisir</option></select></div>
+            <div class="field"><label for="m-amount">Montant</label><input id="m-amount" type="number" min="5" step="5" placeholder="50" required></div>
+          </div>
+          <div class="field"><label for="m-price">Prix de vente souhaité (€)</label><input id="m-price" type="number" min="1" step="0.01" placeholder="45" required></div>
+          <div class="field"><label for="m-code">Code de la carte cadeau</label><input id="m-code" autocomplete="off" required></div>
+          <div class="field"><label for="m-mail">E-mail</label><input id="m-mail" type="email" placeholder="prenom@exemple.com" autocomplete="email" required><small>Votre adresse e-mail nous permet de vous identifier et de vous contacter pour la vente.</small></div>
+          <label class="check"><input type="checkbox" required> <span>Je certifie être le propriétaire légitime de cette carte cadeaux et accepte les <a class="link" href="cgu.html">CGU</a>.</span></label>
+          <button class="btn btn--primary" type="submit">Mettre en vente</button>
+          <div class="result" id="m-ok" style="margin-top:1.2rem"><div class="note note--ok"><svg class="ic"><use href="#i-check"/></svg><span>Votre annonce a bien été publiée. Elle sera visible après vérification de la carte cadeau.</span></div></div>
+        </form>
+      </div>
+    </div></section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="../assets/js/brands.js"></script><script src="../assets/js/site.js"></script><script src="../assets/js/pages.js"></script>
+</body>
+</html>

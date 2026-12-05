@@ -9,7 +9,7 @@ const USER_LABEL = 'SAKO';
 
 // CORS en premier, après la création de app
 app.use(cors({
-  origin: 'https://cartivo-giftcard.netlify.app',
+  origin: 'https://cartivogiftcard.vercel.app/',
   methods: ['GET', 'POST', 'OPTIONS'],
   allowedHeaders: ['Content-Type']
 }));
